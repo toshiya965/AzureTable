@@ -28,7 +28,7 @@ def index():
     return render_template("index.html", messages=messages)
 
 
-@app.route("/post", methods=["POST"])
+@app.route("/post", methods=["POST"])   
 def post():
     # フォームから送られた値を受け取る
     name = request.form.get("name", "").strip()
